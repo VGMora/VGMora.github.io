@@ -55,3 +55,5 @@ docs/
 
 # Mac files
 .DS_Store
+
+**/*.quarto_ipynb
